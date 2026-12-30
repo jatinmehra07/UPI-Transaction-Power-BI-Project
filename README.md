@@ -10,7 +10,6 @@ This project provides a comprehensive overview of Unified Payments Interface (UP
 ---
 
 ## 🖥️ Dashboard Preview
-![UPI Dashboard Overview](assets/dashboard_preview.png)
 <img width="1173" height="784" alt="Screenshot 2026-08-26 165616" src="https://github.com/user-attachments/assets/2cc39a11-ef98-416c-a2ca-839d5aa11716" />
 
 <img width="940" height="625" alt="Screenshot 2026-08-26 164602" src="https://github.com/user-attachments/assets/65a989fc-ba41-4844-9ad7-c289df5bf0c2" />
